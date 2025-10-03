@@ -1,45 +1,287 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Founders Basketball Nonprofit</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Founders Basketball | Empowering Youth Through Sport</title>
+  <meta name="description" content="Founders Basketball is a nonprofit empowering youth through basketball, mentorship, and community programs. Join us as a donor or sponsor to expand our impact." />
+  <meta name="theme-color" content="#16a34a" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Founders Basketball | Empowering Youth Through Sport" />
+  <meta property="og:description" content="We provide youth leagues, skills clinics, and mentorship programs that build confidence on and off the court." />
+  <!-- Optional: add a hosted image later -->
+  <!-- <meta property="og:image" content="/og-image.jpg" /> -->
+  <!-- <meta property="og:url" content="https://foundersbasketball.web.app" /> -->
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Founders Basketball | Empowering Youth Through Sport" />
+  <meta name="twitter:description" content="We provide youth leagues, skills clinics, and mentorship programs that build confidence on and off the court." />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2746%27 fill=%27%23f97316%27/%3E%3Cpath d=%27M5 50h90M50 5v90M18 18l64 64M18 82l64-64%27 stroke=%27%23000000%27 stroke-opacity=%270.3%27 stroke-width=%278%27/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "Founders Basketball",
+    "url": "https://foundersbasketball.web.app",
+    "description": "Founders Basketball is a nonprofit empowering youth through basketball, mentorship, and community programs.",
+    "areaServed": "US",
+    "nonprofitStatus": "https://schema.org/Nonprofit501c3",
+    "email": "info@foundersbasketball.org"
+  }
+  </script>
 </head>
 <body>
-    <header>
-        <h1>Founders Basketball</h1>
-        <nav>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#programs">Programs</a></li>
-                <li><a href="#donate">Donate</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+  <!-- Header / Navigation -->
+  <header class="header" role="banner">
+    <div class="container nav" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>Founders Basketball</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#programs">Programs</a>
+        <a href="#impact">Impact</a>
+        <a href="#sponsors">Sponsors</a>
+        <a href="#donate">Donate</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a class="btn btn-outline" href="#sponsors">Sponsor</a>
+        <a class="btn btn-primary" href="#donate">Donate</a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="visually-hidden">Menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="drawer" id="mobileDrawer" aria-label="Mobile navigation">
+      <a href="#programs">Programs</a>
+      <a href="#impact">Impact</a>
+      <a href="#sponsors">Sponsors</a>
+      <a href="#donate">Donate</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero section" id="about">
+      <div class="container hero-inner">
+        <div>
+          <span class="section-eyebrow">Community nonprofit</span>
+          <h1>Empowering youth through basketball, mentorship, and community</h1>
+          <p class="lead">We create safe, supportive spaces for young people to grow as athletes and leaders—on and off the court.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#donate">Donate now</a>
+            <a class="btn btn-outline" href="#sponsors">Sponsor a team</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-ball"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact / KPIs -->
+    <section class="section" id="impact">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Our impact</span>
+          <h2>Building skills, confidence, and community</h2>
+          <p class="lead">Your support helps us reach more youth with high-quality programming and mentorship opportunities.</p>
+        </header>
+
+        <div class="kpi-grid" role="list">
+          <div class="kpi" role="listitem">
+            <h3>500+</h3>
+            <p>Youth served annually</p>
+          </div>
+          <div class="kpi" role="listitem">
+            <h3>120</h3>
+            <p>Scholarships awarded</p>
+          </div>
+          <div class="kpi" role="listitem">
+            <h3>80</h3>
+            <p>Volunteer coaches</p>
+          </div>
+          <div class="kpi" role="listitem">
+            <h3>25</h3>
+            <p>Partner schools</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="section" id="programs">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Programs</span>
+          <h2>What we offer</h2>
+          <p class="lead">Age-appropriate programs designed to meet youth where they are and help them thrive.</p>
+        </header>
+
+        <div class="grid">
+          <article class="card">
+            <span class="tag">Ages 8–18</span>
+            <h3>Youth Leagues</h3>
+            <p>Seasonal competitive and recreational leagues that teach fundamentals, teamwork, and sportsmanship.</p>
+            <button class="btn btn-outline" data-scroll="#contact">Ask about registration</button>
+          </article>
+
+          <article class="card">
+            <span class="tag">All levels</span>
+            <h3>Skills Clinics</h3>
+            <p>Position-specific training and development clinics led by experienced coaches and mentors.</p>
+            <button class="btn btn-outline" data-scroll="#contact">Join a clinic</button>
+          </article>
+
+          <article class="card">
+            <span class="tag">Academic support</span>
+            <h3>Mentorship & Tutoring</h3>
+            <p>Holistic support that extends beyond the court with mentorship, tutoring, and life skills workshops.</p>
+            <button class="btn btn-outline" data-scroll="#contact">Learn more</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sponsors -->
+    <section class="section" id="sponsors">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Sponsors</span>
+          <h2>Partners powering our mission</h2>
+          <p class="lead">We collaborate with businesses and community leaders to expand access and impact.</p>
+        </header>
+
+        <div class="logo-grid" aria-label="Sponsor logos">
+          <div class="logo-tile">Your Logo</div>
+          <div class="logo-tile">Your Logo</div>
+          <div class="logo-tile">Your Logo</div>
+          <div class="logo-tile">Your Logo</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Donate -->
+    <section class="section donate" id="donate">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Donate</span>
+          <h2>Invest in brighter futures</h2>
+          <p class="lead">Every contribution fuels scholarships, safe spaces, and transformative programs.</p>
+        </header>
+
+        <div class="plan-grid">
+          <div class="plan">
+            <div class="price">$25</div>
+            <p class="desc">Covers new basketballs and training gear.</p>
+            <button class="btn btn-primary" data-donate-tier="25">Give $25</button>
+          </div>
+          <div class="plan">
+            <span class="badge">Most Impact</span>
+            <div class="price">$100</div>
+            <p class="desc">Provides a month of league fees for a student.</p>
+            <button class="btn btn-primary" data-donate-tier="100">Give $100</button>
+          </div>
+          <div class="plan">
+            <div class="price">$250</div>
+            <p class="desc">Funds a full season scholarship for one youth.</p>
+            <button class="btn btn-primary" data-donate-tier="250">Give $250</button>
+          </div>
+        </div>
+        <p class="lead" style="text-align:center; margin-top: 1rem;">
+          Prefer to sponsor? <a href="#sponsors">Explore sponsorships</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Contact</span>
+          <h2>Get in touch</h2>
+          <p class="lead">Have questions about programs, sponsorships, or volunteering? Send us a message.</p>
+        </header>
+
+        <form class="form" id="contactForm" aria-label="Contact form">
+          <div>
+            <label class="visually-hidden" for="name">Name</label>
+            <input class="input" id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div>
+            <label class="visually-hidden" for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" placeholder="Email address" required />
+          </div>
+          <div>
+            <label class="visually-hidden" for="topic">Topic</label>
+            <select class="input" id="topic" name="topic" required>
+              <option value="" disabled selected>Select a topic</option>
+              <option value="programs">Programs</option>
+              <option value="donation">Donations</option>
+              <option value="sponsorship">Sponsorships</option>
+              <option value="volunteer">Volunteering</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div>
+            <label class="visually-hidden" for="message">Message</label>
+            <textarea class="input" id="message" name="message" placeholder="How can we help?" required></textarea>
+          </div>
+          <div>
+            <button type="submit" class="btn btn-primary">Send message</button>
+          </div>
+          <p id="formStatus" class="lead" style="text-align:center; display:none;">Thanks for reaching out — we’ll be in touch soon.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <strong>Founders Basketball</strong>
+        <p class="lead" style="margin-top:.5rem;">A 501(c)(3) nonprofit using sport to open doors for youth.</p>
+      </div>
+      <div>
+        <strong>Navigate</strong>
+        <nav aria-label="Footer">
+          <p><a href="#programs">Programs</a></p>
+          <p><a href="#sponsors">Sponsors</a></p>
+          <p><a href="#donate">Donate</a></p>
+          <p><a href="#contact">Contact</a></p>
         </nav>
-    </header>
-    <main>
-        <section id="about">
-            <h2>About Us</h2>
-            <p>Welcome to Founders Basketball, a nonprofit dedicated to promoting basketball and community development.</p>
-        </section>
-        <section id="programs">
-            <h2>Our Programs</h2>
-            <p>We offer youth basketball leagues, coaching clinics, and community events.</p>
-        </section>
-        <section id="donate">
-            <h2>Donate</h2>
-            <p>Support our mission by making a donation today.</p>
-            <button id="donate-btn">Donate Now</button>
-        </section>
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <p>Email: info@foundersbasketball.org</p>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2023 Founders Basketball Nonprofit</p>
-    </footer>
-    <script src="script.js"></script>
+      </div>
+      <div>
+        <strong>Contact</strong>
+        <p><a href="mailto:brian@foundersbasketball.org">brian@foundersbasketball.org</a></p>
+        <!-- Optional: add social links -->
+        <!-- <p><a href="#" rel="me">Instagram</a> · <a href="#" rel="me">Facebook</a></p> -->
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
